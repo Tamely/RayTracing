@@ -62,7 +62,7 @@ Or download the installer from [cmake.org](https://cmake.org/download/).
 #### Steps
 1. **Clone the repository**
    ```bat
-   git clone <repo-url>
+   git clone https://github.com/Tamely/RayTracing
    cd RayTracing
    ```
 
@@ -125,7 +125,7 @@ sudo apt install build-essential cmake git libgl-dev xorg-dev
 
 ### 2. Clone and Configure
 ```bash
-git clone <repo-url>
+git clone https://github.com/Tamely/RayTracing
 cd RayTracing
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 ```
