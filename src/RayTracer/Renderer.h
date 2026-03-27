@@ -18,8 +18,12 @@ public:
     void Render();
 
     std::shared_ptr<RayTracer::Image> GetFinalImage() const { return m_FinalImage; }
+public:
+    static float LightDirectionX;
+    static float LightDirectionY;
+    static float LightDirectionZ;
 private:
-    uint32_t PerPixel(glm::vec2 coord);
+    glm::vec4 PerPixel(glm::vec2 coord);
 private:
     std::shared_ptr<RayTracer::Image> m_FinalImage;
     uint32_t* m_ImageData = nullptr;

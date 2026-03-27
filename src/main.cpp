@@ -11,6 +11,11 @@ public:
 	{
 		ImGui::Begin("Settings");
 		ImGui::Text("Last render: %.3fms", m_LastRenderTime);
+
+		ImGui::SliderFloat("Light Direction X", &Renderer::LightDirectionX, -1.0f, 1.0f);
+		ImGui::SliderFloat("Light Direction Y", &Renderer::LightDirectionY, -1.0f, 1.0f);
+		ImGui::SliderFloat("Light Direction Z", &Renderer::LightDirectionZ, -1.0f, 1.0f);
+
 		if (ImGui::Button("Render"))
 		{
 			Render();
